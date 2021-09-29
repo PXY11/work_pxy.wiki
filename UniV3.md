@@ -9,7 +9,7 @@
 
 **历史波动率统计结果**
 ![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/FULL_SAMPLE.png)
-全样本统计结果</br>
+全样本统计结果
 从表中可以看出，以一年为周期做统计，波动率中位数从2019年至今一直在上涨。
 ![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/BELOW%20MA.png)
 价格低于50日均线统计结果
