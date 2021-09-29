@@ -10,3 +10,5 @@
 ![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/FULL_SAMPLE.png)
 ![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/BELOW%20MA.png)
 ![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/OVER%20MA.png)
+
+#### 根据统计描述做的波动率建池策略
