@@ -40,6 +40,6 @@
 
 第二次建池后至回测区间末端未撤池
 
-第一次建池期间usdc/eth价值变化情况
+第二次建池期间usdc/eth价值变化情况
 
 ![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%BB%BA%E6%B1%A0a0a1.png)
