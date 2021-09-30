@@ -1,29 +1,29 @@
 波动率具有三个重要特性
 
 * **波动率聚集**
+
 众多研究表明，金融时间序列经常出现波动率聚集性现象，方差会随着时间的改变而改变。所谓的“波动率聚集”是指，金融时间序列的高波动率和低波动率往往会各自聚集在某一时间段，而且高波动率和低波动率聚集的时期会交替出现。
+
 * **均值回归**
+
 波动率和其他众多金融指标一样，具有均值回归的特性。其在偏离价值中枢一定时间后，会以很高的概率向价值中枢收敛。
+
 * **市场下跌时波动率迅速上升**
+
 大量投资者不计成本不管好坏大规模集中抛售是一种群体性行为,带有羊群效应,会导致价格骤跌甚至引发崩盘的壮烈场面,其影响超乎人们想象。恐慌性市场出现有多种原因:如国家出台紧缩政策或利空股市政策、突发性重大负面消息、技术面内在因素影响等。在市场发生恐慌时，波动率会快速上升。
 
 **历史波动率统计结果**
 
 ![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/FULL_SAMPLE.png)
 
-全样本统计结果
+**全样本统计结果**
 
-从表中可以看出，以一年为周期做统计，波动率中位数从2019年至今一直在上涨。
 
-![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/BELOW%20MA.png)
+![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/%E5%85%A8%E6%A0%B7%E6%9C%ACpctStd%E7%BB%9F%E8%AE%A1%E7%BB%93%E6%9E%9C.png)
 
-价格低于50日均线统计结果
+![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/pctStdDist.png)
 
-![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/OVER%20MA.png)
-
-价格高于50日均线统计结果
-
-##根据统计描述做的波动率建池策略
+## 根据统计描述做的波动率建池策略
 
 **策略原则**
 
