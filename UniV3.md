@@ -51,3 +51,7 @@
 第三次建池期间usdc/eth价值变化情况
 
 ![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/pos_3_a01.png)
+
+![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/close.png)
+
+![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/vol.png)
