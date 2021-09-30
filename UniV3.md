@@ -18,7 +18,6 @@
 
 **全样本统计结果**
 
-
 ![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/%E5%85%A8%E6%A0%B7%E6%9C%ACpctStd%E7%BB%9F%E8%AE%A1%E7%BB%93%E6%9E%9C.png)
 
 ![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/pctStdDist.png)
